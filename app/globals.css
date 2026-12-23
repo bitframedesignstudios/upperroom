@@ -1,0 +1,13 @@
+@import "tailwindcss";
+
+@theme {
+  --color-plum: #2a0e40;
+  --color-royal: #4f1f75;
+  --color-gold: #c9a02c;
+  --color-halo: #ecd58a;
+  --color-mist: #f7f4fa;
+  --font-display: var(--font-cormorant), Georgia, serif;
+  --font-body: var(--font-source), system-ui, sans-serif;
+}
+
+:focus-visible { outline: 3px solid var(--color-gold); outline-offset: 3px; }

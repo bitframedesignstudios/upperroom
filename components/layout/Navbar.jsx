@@ -21,10 +21,19 @@ export default function Navbar({ overlay = false }) {
             className="h-14 w-auto"
           />
         </Link>
-        <button className="md:hidden" aria-expanded={open} onClick={() => setOpen(!open)}>
-          {open ? "Close" : "Menu"}
+        <button
+          type="button"
+          className="inline-flex size-11 items-center justify-center md:hidden"
+          aria-label={open ? "Close navigation menu" : "Open navigation menu"}
+          aria-controls="primary-navigation"
+          aria-expanded={open}
+          onClick={() => setOpen(!open)}
+        >
+          <svg viewBox="0 0 24 24" aria-hidden="true" className="size-6" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round">
+            <path d={open ? "M6 6l12 12M18 6L6 18" : "M4 6h16M4 12h16M4 18h16"} />
+          </svg>
         </button>
-        <ul className={`${open ? "flex" : "hidden"} w-full flex-col gap-3 pt-4 md:flex md:w-auto md:flex-row md:gap-8 md:pt-0`}>
+        <ul id="primary-navigation" className={`${open ? "flex" : "hidden"} w-full flex-col gap-3 pt-4 md:flex md:w-auto md:flex-row md:gap-8 md:pt-0`}>
           {links.map((l) => (
             <li key={l.href}>
               <Link href={l.href} onClick={() => setOpen(false)} aria-current={path === l.href ? "page" : undefined}

@@ -36,7 +36,7 @@ export default function AnnouncementBar() {
   return (
     <div className="bg-gold text-plum">
       <div className="mx-auto flex max-w-6xl flex-wrap items-center justify-center gap-x-5 gap-y-2 px-4 py-2 text-sm font-semibold sm:justify-between sm:px-6">
-        <p>Sunday Bible study @ 10:30am · Worship @ 11am</p>
+        <p>Sunday service: 10:30am–1pm</p>
         <div className="flex items-center gap-5">
           <Link href="/contact" className="hover:underline">Give</Link>
           <nav aria-label="Social media" className="flex items-center gap-3">

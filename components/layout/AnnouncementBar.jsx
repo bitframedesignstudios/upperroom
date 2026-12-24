@@ -3,7 +3,7 @@ import Link from "next/link";
 const socialLinks = [
   { name: "Facebook", href: "https://www.facebook.com/upperroommv/" },
   { name: "YouTube", href: "https://www.youtube.com/c/UpperRoomInternationalChurch" },
-  { name: "Instagram", href: "https://www.instagram.com/upperroommv/" },
+  { name: "Instagram", href: "https://www.instagram.com/upperroommvc?jplx=eDkyY3c1NzE3anhv&utm_source=qr" },
 ];
 
 function SocialIcon({ name }) {
